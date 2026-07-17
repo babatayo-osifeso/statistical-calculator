@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Statistical Calculator</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<h1>Statistical Calculator</h1>
+
+<p class="subtitle">Instantly calculate the mean and sample standard deviation of two values.
+</p>
+
+<div class="input-box">
+
+<label>First Value</label>
+
+<input
+type="number"
+step="any"
+id="value1"
+placeholder="0.00">
+
+</div>
+
+<div class="input-box">
+
+<label>Second Value</label>
+
+<input
+type="number"
+step="any"
+id="value2"
+placeholder="0.00">
+
+</div>
+
+<div class="buttons">
+
+<button onclick="calculateSD()">
+Calculate
+</button>
+
+<button class="clear" onclick="clearFields()">
+Clear
+</button>
+
+</div>
+
+<div id="result">
+
+<h2>Result</h2>
+
+<p>Your mean and sample standard deviation will appear here.
+</p>
+
+</div>
+
+<footer>
+    Built with ❤️ by
+    <a href="https://wa.me/2347072036842" target="_blank">
+        Teegreen Tech
+    </a>
+</footer>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
